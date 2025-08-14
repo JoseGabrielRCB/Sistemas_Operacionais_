@@ -1,0 +1,110 @@
+===> FCFS
+
+diagrama de gantt: 4[p1 14|p2 19|p3 21|p4 33|*** 36|p3 38|*** 40|p2 50|p1 53]
+utilizacao da cpu: 83.019%
+throughput: 75.472 processos/segundo
+
+tempo de espera:
+--> p1: 6 ms
+--> p2: 7 ms
+--> p3: 8 ms
+--> p4: 8 ms
+---> tempo de espera medio: 7.250 ms
+
+tempo de turnaround:
+-->p1: 49 ms
+-->p2: 43 ms
+-->p3: 27 ms
+-->p4: 20 ms
+---> tempo de turnaround medio: 34.750 ms
+
+------------------------------------------------------------------------------
+
+===> SJF
+
+diagrama de gantt: 4[p1 14|p3 16|p2 21|p4 33|p3 35|*** 42|p2 52|p1 55]
+utilizacao da cpu: 80.000%
+throughput: 72.727 processos/segundo
+
+tempo de espera:
+--> p1: 8 ms
+--> p2: 9 ms
+--> p3: 5 ms
+--> p4: 8 ms
+---> tempo de espera medio: 7.500 ms
+
+tempo de turnaround:
+-->p1: 51 ms
+-->p2: 45 ms
+-->p3: 24 ms
+-->p4: 20 ms
+---> tempo de turnaround medio: 35.000 ms
+
+------------------------------------------------------------------------------
+
+===> SRTF
+
+diagrama de gantt: 4[p1 7|p2 12|p3 14|p1 21|p4 29|p3 31|p4 35|p2 45|*** 51|p1 54]
+utilizacao da cpu: 81.481%
+throughput: 74.074 processos/segundo
+
+tempo de espera:
+--> p1: 7 ms
+--> p2: 2 ms
+--> p3: 1 ms
+--> p4: 10 ms
+---> tempo de espera medio: 5.000 ms
+
+tempo de turnaround:
+-->p1: 50 ms
+-->p2: 38 ms
+-->p3: 20 ms
+-->p4: 22 ms
+---> tempo de turnaround medio: 32.500 ms
+
+------------------------------------------------------------------------------
+
+===> PRIORIDADE PREEMPTIVO
+
+diagrama de gantt: 4[p1 7|p2 12|p3 13|p4 25|p3 26|p1 33|p2 43|p3 45|*** 63|p1 66]
+utilizacao da cpu: 66.667%
+throughput: 60.606 processos/segundo
+
+tempo de espera:
+--> p1: 19 ms
+--> p2: 0 ms
+--> p3: 15 ms
+--> p4: 0 ms
+---> tempo de espera medio: 8.500 ms
+
+tempo de turnaround:
+-->p1: 62 ms
+-->p2: 36 ms
+-->p3: 34 ms
+-->p4: 12 ms
+---> tempo de turnaround medio: 36.000 ms
+
+------------------------------------------------------------------------------
+
+===> ROUND-ROBIN (q=4ms)
+
+diagrama de gantt: 4[p1 8|p2 12|p1 16|p3 18|p2 19|p4 23|p1 25|p4 33|p3 35|*** 40|p2 50|*** 55|p1 58]
+utilizacao da cpu: 75.862%
+throughput: 68.966 processos/segundo
+
+tempo de espera:
+--> p1: 11 ms
+--> p2: 7 ms
+--> p3: 5 ms
+--> p4: 8 ms
+---> tempo de espera medio: 7.750 ms
+
+tempo de turnaround:
+-->p1: 54 ms
+-->p2: 43 ms
+-->p3: 24 ms
+-->p4: 20 ms
+---> tempo de turnaround medio: 35.250 ms
+
+------------------------------------------------------------------------------
+
